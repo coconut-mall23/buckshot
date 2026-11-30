@@ -4,7 +4,7 @@ Use (https://heyhtml.com/) to run the code, does now save progress.
 
 STEPS:
 
-1.) Go to the game in game forder and press the download icon <img width="761" height="366" alt="image" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543bf8b0ab" />
+1.) Go to the games folder and press the download icon <img width="761" height="366" alt="image" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543bf8b0ab" />
 .
 
 2.) Go to heyhtml.com
