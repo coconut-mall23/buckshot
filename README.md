@@ -23,7 +23,8 @@ A collection of browser games sourced from community web ports.
 
 4. Double-click the file for your game.
 
-   <img width="682" height="427" alt="image" src="https://github.com/user-attachments/assets/04d05cf0-a95b-4f5e-9f67-4b18dca2ed5f" />
+   <img width="712" height="437" alt="image" src="https://github.com/user-attachments/assets/73d0dd13-f87d-4ccb-a636-d067a83eb427" />
+
 
 5. Done.
 
