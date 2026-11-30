@@ -19,12 +19,11 @@ A collection of browser games sourced from community web ports.
 
 3. Press **Open**.
 
-   <img width="219" height="114" alt="image" src="https://github.com/user-attachments/assets/002233e8-11cf-4f69-be21-098ae2dee641" />
+   <img width="219" height="114" alt="image" src="https://github.com/user-attachments/assets/002233e8-11cf-4f69-be21-072a37d64dca" />
 
 4. Double-click the file for your game.
 
-   <img width="712" height="437" alt="image" src="https://github.com/user-attachments/assets/73d0dd13-f87d-4ccb-a636-d067a83eb427" />
-
+   <img width="712" height="437" alt="image" src="https://github.com/user-attachments/assets/73d0dd13-f87d-4ccb-a636-d067a81eb427" />
 
 5. Wait for game to load
 
@@ -34,3 +33,5 @@ A collection of browser games sourced from community web ports.
 
 - Click the X in the corners of the available canvas in each game. They block inputs.
 - If the game file is not in the tab, repeat steps 2–5 and progress should now be saved.
+
+You have to use [W3Schools](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_basic) for Clover Pit.
