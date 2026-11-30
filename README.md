@@ -11,23 +11,23 @@ A collection of browser games sourced from community web ports.
 
 > The games do not save progress by default.
 
-1. Open the [`games`](./games) folder and download the HTML file for the game you want to play.
+1. Open the [`games`](./games) folder and press the download icon.
 
-   <img width="761" height="366" alt="Download icon in the games folder" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543755?raw=true" />
+   <img width="761" height="366" alt="image" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543bf8b0ab" />
 
-2. Open [heyhtml.com](https://heyhtml.com/) in your browser.
+2. Go to [heyhtml.com](https://heyhtml.com/).
 
-3. Click **Open**.
+3. Press **Open**.
 
-   <img width="219" height="114" alt="Open button on heyhtml.com" src="https://github.com/user-attachments/assets/002233e8-11cf-4f68-be21-098ae2dee641" />
+   <img width="219" height="114" alt="image" src="https://github.com/user-attachments/assets/002233e8-11cf-4f69-be21-098ae2dee641" />
 
-4. Double-click the downloaded game file.
+4. Double-click the file for your game.
 
-   <img width="682" height="427" alt="Selecting a downloaded game file" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543bf8b0ab" />
+   <img width="682" height="427" alt="image" src="https://github.com/user-attachments/assets/04d05cf0-a95b-4f5e-9f67-4b18dca2ed5f" />
 
-5. The game should now start.
+5. Done.
 
 ## Tips
 
-- Close the **X** in the corner of any canvas that appears over a game. These overlays may block game inputs.
-- Progress may persist after reinserting the code and returning to the site. This only works if your cookies are not cleared.
+- Click the X in the corners of the available canvas in each game. They block inputs.
+- Your data may save when you insert the code again after returning to the site, but only if you do not wipe your cookies.
