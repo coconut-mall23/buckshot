@@ -26,7 +26,9 @@ A collection of browser games sourced from community web ports.
    <img width="712" height="437" alt="image" src="https://github.com/user-attachments/assets/73d0dd13-f87d-4ccb-a636-d067a83eb427" />
 
 
-5. Done.
+5. Wait for game to load
+
+6. Done
 
 ## Tips
 
