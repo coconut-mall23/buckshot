@@ -1,16 +1,21 @@
 ports from https://github.com/genizy/web-port/tree/main/buckshot-roulette/ and https://github.com/Reeyuki/yukios-games/tree/main/html
 
-Use (https://www.w3schools.com/html/tryit.asp?filename=tryhtml_default_default) to run the code, does NOT save progress if site is reloaded.
+Use (https://heyhtml.com/) to run the code, does now save progress.
 
 STEPS:
 
-1.) Go to the game in game forder and copy all of the code.
+1.) Go to the game in game forder and press the download icon <img width="761" height="366" alt="image" src="https://github.com/user-attachments/assets/1a08199a-9f75-40d5-892b-ec543bf8b0ab" />
+.
 
-2.) Go to W3 schools tryit for HTML code.
+2.) Go to heyhtml.com
 
-3.) Paste your code to W3 schools and press run
+3.) Press open <img width="219" height="114" alt="image" src="https://github.com/user-attachments/assets/002233e8-11cf-4f69-be21-098ae2dee641" />
 
-4.) done.
+
+4.) double press the file of your game <img width="682" height="427" alt="image" src="https://github.com/user-attachments/assets/2f2b74ae-05e4-4040-b653-f554f9f0504a" />
+
+5.) Done
+
 
 
 
