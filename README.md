@@ -30,4 +30,4 @@ A collection of browser games sourced from community web ports.
 ## Tips
 
 - Click the X in the corners of the available canvas in each game. They block inputs.
-- Your data may save when you insert the code again after returning to the site, but only if you do not wipe your cookies.
+- If the game file is not in the tab, repeat steps 2–5 and progress should now be saved.
